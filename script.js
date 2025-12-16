@@ -5,7 +5,7 @@ const students = [
   { name: "Mona", math: 55, english: 50, science: 48 },
   { name: "Youssef", math: 88, english: 85, science: 90 },
   { name: "Layla", math: 78, english: 80, science: 75 },
-  { name: "Karim", math: null, english: 70, science: 65 }, // Missing score example
+  { name: "Karim", math: null, english: 70, science: 65 }, 
 ];
 
 console.log("=== CLASSROOM GRADES ANALYSIS ===\n");
@@ -121,5 +121,6 @@ for (let i = 0; i < students.length; i++) {
 
 console.log(`Passed (≥60): ${passedCount} students`);
 console.log(`Failed (<60): ${failedCount} students`);
+
 
 console.log("\n=== END OF REPORT ===");
